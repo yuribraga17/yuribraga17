@@ -115,12 +115,6 @@ class YuriBraga {
 
 
 ## 📊 Estatísticas GitHub
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=yuribraga17&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=7589D5&icon_color=7589D5&text_color=C9D1D9"/>
-  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=yuribraga17&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=7589D5&text_color=C9D1D9"/>
-</div>
-
 <div align="center">
   <img src="https://streak-stats.demolab.com/?user=yuribraga17&hide_border=true&background=0D1117&ring=7589D5&fire=7589D5&currStreakLabel=7589D5&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=808B98&sideLabels=C9D1D9" alt="GitHub Streak"/>
 </div>
