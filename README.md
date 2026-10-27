@@ -19,7 +19,7 @@
 class YuriBraga {
   public nome: string = "Yuri Braga";
   public cargo: string = "Developer Full Stack";
-  public empresa: string = "Quebrada Network";
+  public empresa: string = "N/A";
   public localização: string = "Minas Gerais, Brasil";
 
   public especialidades: string[] = [
@@ -145,7 +145,6 @@ class YuriBraga {
 
 ## 💡 O que estou fazendo agora
 
-- 🔭 Trabalhando em **projetos na Quebrada Network**
 - 🎮 Desenvolvendo **resources personalizados para servidores FiveM**
 - 🌱 Aprendendo **Cloud Computing e DevOps**
 - 👯 Procurando colaborar em **projetos open source e comunidade FiveM**
